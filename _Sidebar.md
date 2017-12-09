@@ -1,5 +1,5 @@
-Home Page
-Weapons
-Story
-Enemies
-Vehicles
+* [Home Page](https://github.com/Thor1568/MechTrinity/wiki/)
+* Weapons
+* Story
+* Enemies
+* Vehicles
